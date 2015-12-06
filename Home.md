@@ -19,7 +19,7 @@ Create a <div> container for the panel at the to of the body:
 </div>
 ``` 
 
-## Loading Scripts and starting the panel
+## Loading scripts and starting the panel
 Loading JavaScript and start the panel at the bottom of your page:
 
 ```html
