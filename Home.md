@@ -2,7 +2,7 @@
 
 **To integrate the ASpael into your Website follow the steps below**
 
-## Link Styesheets
+## Link Stylesheets
 Link this two stylesheets into your site:
 
 ```html
