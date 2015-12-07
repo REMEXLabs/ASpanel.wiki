@@ -11,7 +11,7 @@ Link this two stylesheets into your site:
 ```
 
 ## Creating Panel Container
-Create a "div" container for the panel at the to of the body:
+Create a "div" container for the panel at the top of the body:
 
 ```html
 <div id="panel-container">
