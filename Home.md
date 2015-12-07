@@ -1,6 +1,6 @@
 # ASpanel
 
-**To integrate the ASpael into your Website follow the steps below**
+**To integrate the ASpanel into your Website follow the steps below**
 
 ## Link Stylesheets
 Link this two stylesheets into your site:
