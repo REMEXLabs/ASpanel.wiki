@@ -67,8 +67,8 @@ To use the common or application-specific term 'simplifiedUiEnabled' you have to
 ## Testing your application
 You can test your application in Google Chrome using the following commands to login and logout users.
 **Attention:** 
-*A user has to be logged out before another user can login!
-*GPII Local Flow Manager with unversal review 4 brach is required!
+* A user has to be logged out before another user can login!
+* GPII Local Flow Manager with unversal review 4 brach is required!
 
 ### Login
 ```html
