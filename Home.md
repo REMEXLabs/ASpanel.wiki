@@ -3,11 +3,11 @@
 **To integrate the ASpanel into your Website follow the steps below**
 
 ## Link Stylesheets
-Link this two stylesheets into your site:
+Link these two stylesheets into your site:
 
 ```html
 <link href="css/normalize.css" rel="stylesheet" />	
-<link href="css/main.css" rel="stylesheet">
+<link href="css/main.css" rel="stylesheet" />
 ```
 
 ## Creating Panel Container
@@ -42,7 +42,7 @@ Loading JavaScript and start the panel at the bottom of your page:
 ```
 
 ## Setup default and simlyfied and default UI
-To use the common or application-specific term 'simplifiedUiEnabled' you have to setup the path to the UIs in 'gpii.js'
+To use the common or application-specific term 'simplifiedUiEnabled' you have to set up the path to the UIs in 'gpii.js'
 ```javascript
  module.loadUI = function(simplified) {
 
@@ -68,8 +68,8 @@ To use the common or application-specific term 'simplifiedUiEnabled' you have to
 You can test your application in Google Chrome using the following commands to login and logout users.
 
 **Attention:** 
-* A user has to be logged out before another user can login!
-* GPII Local Flow Manager with unversal review 4 brach is required!
+* A user has to be logged out before another user can log in!
+* GPII Local Flow Manager with universal review 4 branch is required!
 
 ### Login
 ```html
