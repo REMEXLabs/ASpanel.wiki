@@ -41,7 +41,7 @@ Loading JavaScript and start the panel at the bottom of your page:
 </script>
 ```
 
-## Setup default and simlyfied and default UI
+## Setup default and simplyfied and default UI
 To use the common or application-specific term 'simplifiedUiEnabled' you have to set up the path to the UIs in 'gpii.js'
 ```javascript
  module.loadUI = function(simplified) {
