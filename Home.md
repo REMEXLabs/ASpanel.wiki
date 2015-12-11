@@ -40,3 +40,26 @@ Loading JavaScript and start the panel at the bottom of your page:
 	});
 </script>
 ```
+
+## Setup Default and simlyfied and default UI
+To use the common or application-specific term 'simplifiedUiEnabled' you have to setup the path to the UIs in 'gpii.js'
+```javascript
+ module.loadUI = function(simplified) {
+
+        currentURL = parent.document.URL;
+        
+        if(simplified) {
+            // If current website is NOT simplified ui then load it.
+            
+             if (currentURL.indexOf("http://mario-ui.gpii.eu") == -1) {
+                 parent.window.location.href = "http://mario-ui.gpii.eu";
+             }
+  
+        } else {
+            // If current website is NOT default ui then load it.       
+    
+             if (currentURL.indexOf("http://olb.gpii.eu") == -1){
+                 parent.window.location.href = "http://olb.gpii.eu";
+             }           
+    };
+```
