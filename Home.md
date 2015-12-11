@@ -63,3 +63,28 @@ To use the common or application-specific term 'simplifiedUiEnabled' you have to
              }           
     };
 ```
+
+## Testing your application
+You can test your application in Google Chrome using the following commands to login and logout users.
+Attention: A user has to be logged out before another user can login!
+GPII Local Flow Manager with unversal review 4 brach is required!
+
+### Login
+```html
+http://localhost:8081/user/olb_Carla/login
+```
+### Logout
+```html
+http://localhost:8081/user/olb_Carla/logout
+```
+### Check for current user
+```html
+http://localhost:8081/userToken
+```
+### Users
+
+* olb_Carla
+* olb_Alicia_app
+* olb_Lara
+* olb_KimCallahan
+* olb_Alicia_cmn
