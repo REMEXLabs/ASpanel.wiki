@@ -41,7 +41,7 @@ Loading JavaScript and start the panel at the bottom of your page:
 </script>
 ```
 
-## Setup default and simplyfied and default UI
+## Setup default UI and simplified UI
 To use the common or application-specific term 'simplifiedUiEnabled' you have to set up the path to the UIs in 'gpii.js'
 ```javascript
  module.loadUI = function(simplified) {
@@ -49,14 +49,14 @@ To use the common or application-specific term 'simplifiedUiEnabled' you have to
         currentURL = parent.document.URL;
         
         if(simplified) {
-            // If current website is NOT simplified ui then load it.
+            // If current website is NOT simplified UI then load it.
             
              if (currentURL.indexOf("http://mario-ui.gpii.eu") == -1) {
                  parent.window.location.href = "http://mario-ui.gpii.eu";
              }
   
         } else {
-            // If current website is NOT default ui then load it.       
+            // If current website is NOT default UI then load it.       
     
              if (currentURL.indexOf("http://olb.gpii.eu") == -1){
                  parent.window.location.href = "http://olb.gpii.eu";
