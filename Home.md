@@ -7,7 +7,7 @@ Link these two stylesheets into your site:
 
 ```html
 <link href="css/normalize.css" rel="stylesheet" />	
-<link href="css/main.css" rel="stylesheet" />
+<link href="css/toolbar.css" rel="stylesheet" />
 ```
 
 ## Creating Panel Container
