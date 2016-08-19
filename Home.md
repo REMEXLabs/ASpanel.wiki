@@ -7,7 +7,9 @@ Link these two stylesheets into your site:
 
 ```html
 <link href="css/normalize.css" rel="stylesheet" />	
-<link href="css/toolbar.css" rel="stylesheet" />
+<link href="css/aspanel.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tooltipster/3.3.0/css/tooltipster.min.css">
+<link rel="stylesheet" href="css/pictofy.css">
 ```
 
 ## Creating Panel Container
@@ -26,6 +28,9 @@ Loading JavaScript and start the panel at the bottom of your page:
 <script type="text/javascript" src="js/libs/jquery-1.10.2.js"></script>
 <script type="text/javascript" src="js/libs/jquery.mypanel.js"></script>
 <script type="text/javascript" src="js/libs/jquery.tableofcontents.js"></script>
+<script type="text/javascript" src="js/libs/jquery.res.min.js"></script>
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/tooltipster/3.3.0/js/jquery.tooltipster.min.js"></script>
+<script type="text/javascript" src="js/libs/jquery.pictofy.min.js"></script>
 <script type="text/javascript" src="js/functions/ASfunctions.js"></script>
 
 <script type="text/javascript">
