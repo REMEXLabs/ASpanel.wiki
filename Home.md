@@ -95,3 +95,7 @@ http://localhost:8081/userToken
 * olb_Lara
 * olb_KimCallahan
 * olb_Alicia_cmn
+
+## Notes
+
+Note that dynamic ui frameworks like Angular or React may not play well with things like the pictogram support. This panel was tested with static websites.
